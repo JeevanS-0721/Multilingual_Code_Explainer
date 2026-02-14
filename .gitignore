@@ -1,0 +1,6 @@
+llama_cpp_bin/
+models/
+*.gguf
+.venv/
+node_modules/
+__pycache__/
